@@ -2,8 +2,10 @@
 /**
  * DokuWiki Plugin ins (Syntax Component)
  *
+ * Enables <ins>underline</ins> tag
+ *
  * @license GPL 2 http://www.gnu.org/licenses/gpl-2.0.html
- * @author  Your Name
+ * @author  yuimax
  */
 
 class syntax_plugin_ins extends DokuWiki_Syntax_Plugin {

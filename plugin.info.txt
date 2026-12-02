@@ -1,7 +1,7 @@
 base   ins
-author Your Name
-email  your@email.com
-date   2026-11-29
+author yuimax
+email  noreply@yuimax.org
+date   2026-12-03
 name   Ins Plugin
 desc   Enables <ins>underline</ins> tag
-url    https://example.com
+url    https://github.com/yuimax/dokuwiki-plugin-ins
